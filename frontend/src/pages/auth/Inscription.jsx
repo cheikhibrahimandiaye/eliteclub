@@ -47,8 +47,9 @@ const Inscription = () => {
             style={{
               width: 'clamp(120px, 35vw, 180px)',
               height: 'auto',
+              display: 'block',
+              margin: '0 auto 0.75rem',
               filter: 'drop-shadow(0 0 20px rgba(201,168,76,0.2))',
-              marginBottom: '0.75rem',
             }}
           />
           <div style={{ fontFamily: 'var(--font-ui)', fontSize: '0.65rem', letterSpacing: '0.3em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
